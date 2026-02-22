@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<title>IOTE | Home</title>
+
+<!-- Bootstrap -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<!-- Google Font -->
+<link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+body {
+    font-family: 'Prompt', sans-serif;
+}
+
+/* ===== Navbar ===== */
+.navbar {
+    background: rgba(0,0,0,0.35);
+    transition: 0.4s;
+}
+.navbar a {
+    color: #fff !important;
+}
+.navbar.scrolled {
+    background: #111 !important;
+}
+
+/* ===== Hero ===== */
+.hero {
+    height: 100vh;
+    background: url("https://images.unsplash.com/photo-1494526585095-c41746248156")
+        center/cover no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+.hero-overlay {
+    background: rgba(255,255,255,0.65);
+    padding: 50px;
+    border-radius: 15px;
+    animation: fadeUp 1.2s ease;
+}
+@keyframes fadeUp {
+    from {opacity:0; transform:translateY(30px);}
+    to {opacity:1; transform:translateY(0);}
+}
+
+/* ===== Section title ===== */
+.section-line {
+    width: 90px;
+    height: 4px;
+    background: linear-gradient(90deg,#0d6efd,#6610f2);
+    border-radius: 10px;
+    margin: auto;
+}
+
+/* ===== Program Card ===== */
+.program-card {
+    background: #fff;
+    border-radius: 18px;
+    padding: 30px 20px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+    transition: 0.35s;
+    height: 100%;
+}
+.program-card:hover {
+    transform: translateY(-12px);
+    box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+}
+.program-icon {
+    width: 70px;
+    margin-bottom: 15px;
+}
+
+/* ===== Scroll reveal ===== */
+.reveal {
+    opacity: 0;
+    transform: translateY(40px);
+    transition: 0.9s ease;
+}
+.reveal.active {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* ===== Footer ===== */
+footer {
+    background: #111;
+    color: #aaa;
+    padding: 30px 0;
+    text-align: center;
+}
+
+/* Language button */
+.lang-btn {
+    border: 1px solid #fff;
+    background: transparent;
+    color: #fff;
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 14px;
+}
+.lang-btn.active {
+    background: #fff;
+    color: #000;
+}
+</style>
+</head>
+
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg fixed-top">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="index.html">IOTE</a>
+
+    <button class="navbar-toggler bg-light" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="menu">
+      <ul class="navbar-nav mx-auto">
+        <li class="nav-item">
+          <a class="nav-link active" href="index.html" data-th="หน้าแรก" data-en="Home">หน้าแรก</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="admission.html" data-th="Admission" data-en="Admission">Admission</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="about.html" data-th="เกี่ยวกับเรา" data-en="About Us">เกี่ยวกับเรา</a>
+        </li>
+      </ul>
+
+      <div class="d-flex align-items-center gap-2">
+        <button class="lang-btn active" onclick="setLang('th')" id="btn-th">TH</button>
+        <button class="lang-btn" onclick="setLang('en')" id="btn-en">EN</button>
+        <a href="login.html" class="btn btn-outline-light ms-2" data-th="เข้าสู่ระบบ" data-en="Login">เข้าสู่ระบบ</a>
+        <a href="register.html" class="btn btn-light" data-th="สมัคร" data-en="Register">สมัคร</a>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<!-- Hero -->
+<section class="hero">
+<div class="hero-overlay">
+    <h1 class="fw-bold display-5"
+        data-th="ภาควิชาวิศวกรรมไอโอทีและสารสนเทศ"
+        data-en="Department of IoT and Information">
+        Department of IoT and Information
+    </h1>
+    <h2 class="fw-semibold"
+        data-th="วิศวกรรม"
+        data-en="Engineering">
+        Engineering
+    </h2>
+</div>
+</section>
+
+<!-- Programs -->
+<section class="py-5 bg-white">
+<div class="container">
+
+<div class="text-center mb-5">
+    <div class="section-line"></div>
+    <h4 class="fw-bold mt-3"
+        data-th="หลักสูตรที่เปิดสอน"
+        data-en="Programs Offered">
+        หลักสูตรที่เปิดสอน
+    </h4>
+</div>
+
+<div class="row g-4">
+
+<div class="col-md-3 col-sm-6 reveal">
+<div class="program-card text-center">
+<h6 class="fw-semibold">
+BACHELOR OF ENGINEERING<br>(IOT SYSTEM AND INFORMATION)
+</h6>
+<p class="small"
+   data-th="ปริญญาตรี วิศวกรรมไอโอทีและสารสนเทศ"
+   data-en="Bachelor of Engineering (IoT System and Information)">
+   ปริญญาตรี วิศวกรรมไอโอทีและสารสนเทศ
+</p>
+</div>
+</div>
+
+<div class="col-md-3 col-sm-6 reveal">
+<div class="program-card text-center">
+<h6 class="fw-semibold">DUAL DEGREE</h6>
+<p class="small"
+   data-th="สองปริญญา IoT + ฟิสิกส์อุตสาหกรรม"
+   data-en="Dual Degree IoT & Industrial Physics">
+   สองปริญญา IoT + ฟิสิกส์อุตสาหกรรม
+</p>
+</div>
+</div>
+
+<div class="col-md-3 col-sm-6 reveal">
+<div class="program-card text-center">
+<h6 class="fw-semibold">CONTINUOUS PROGRAM</h6>
+<p class="small"
+   data-th="หลักสูตรต่อเนื่อง"
+   data-en="Continuous Program">
+   หลักสูตรต่อเนื่อง
+</p>
+</div>
+</div>
+
+<div class="col-md-3 col-sm-6 reveal">
+<div class="program-card text-center">
+<h6 class="fw-semibold">MASTER & Ph.D.</h6>
+<p class="small">AIoT and Information</p>
+</div>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- Footer -->
+<footer>
+<p class="mb-1"
+   data-th="ภาควิชาวิศวกรรมไอโอทีและสารสนเทศ"
+   data-en="Department of IoT and Information Engineering">
+   ภาควิชาวิศวกรรมไอโอทีและสารสนเทศ
+</p>
+<p class="small">© 2026 IOTE. All rights reserved.</p>
+</footer>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+<script>
+function setLang(lang) {
+    document.documentElement.lang = lang;
+
+    document.querySelectorAll("[data-th]").forEach(el => {
+        el.textContent = el.dataset[lang];
+    });
+
+    document.getElementById("btn-th").classList.toggle("active", lang === "th");
+    document.getElementById("btn-en").classList.toggle("active", lang === "en");
+}
+
+// Navbar scroll + reveal
+window.addEventListener("scroll", () => {
+    document.querySelector(".navbar")
+        .classList.toggle("scrolled", window.scrollY > 50);
+
+    document.querySelectorAll(".reveal").forEach(el => {
+        if (el.getBoundingClientRect().top < window.innerHeight - 100) {
+            el.classList.add("active");
+        }
+    });
+});
+</script>
+
+</body>
+</html>
